@@ -1,0 +1,13 @@
+node_modules/
+dist/
+dist-ssr/
+target/
+__pycache__/
+*.py[cod]
+*.local
+.env.local
+*.log
+Sylva v4.exe
+New folder/
+Sylva/ollama_test.txt
+Sylva/out.json
