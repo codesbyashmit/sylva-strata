@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sylva-bg: #0A0A0C;
+  --color-sylva-sidebar: #111113;
+  --color-sylva-accent: #3B82F6;
+}
+
+body {
+  background-color: transparent; 
+  color: white;
+  margin: 0;
+  overflow: hidden;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+[data-tauri-drag-region] {
+  app-region: drag;
+  -webkit-app-region: drag;
+}
+.cursor-pointer,
+button,
+input,
+svg,
+div[onClick] {
+  app-region: no-drag !important;
+  -webkit-app-region: no-drag !important;
+}
+.no-drag {
+  app-region: no-drag !important;
+  -webkit-app-region: no-drag !important;
+}
+
